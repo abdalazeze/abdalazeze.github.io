@@ -1,0 +1,657 @@
+---
+// Abdulaziz Nour Eddin — portfolio (single page, bilingual EN/AR, dark default)
+const email = "abd.alazeze@gmail.com";
+const linkedin = "https://linkedin.com/in/abdalazeze";
+const github = "https://github.com/abdalazeze"; // TODO: confirm/replace
+const cv = "/AbdulAziz-Nour-Eddin-CV.pdf";
+---
+
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Abdulaziz Nour Eddin — Senior Backend / Full-Stack Engineer</title>
+    <meta
+      name="description"
+      content="Senior PHP/Laravel engineer. 12+ years building backend systems that stay fast under load."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <div class="wrap nav-in">
+        <a class="brand" href="#top">
+          <span class="brand-mark">AN</span>
+          <span class="brand-name" data-i18n="brandName">Abdulaziz Nour Eddin</span>
+        </a>
+        <div class="nav-ctrl">
+          <div class="seg" role="group" aria-label="Language">
+            <button class="seg-btn is-on" data-lang="en" aria-pressed="true">EN</button>
+            <button class="seg-btn" data-lang="ar" aria-pressed="false">ع</button>
+          </div>
+          <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-dot"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero wrap">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">Senior Backend · Full-Stack Engineer</p>
+        <h1 class="hero-h1 reveal" data-i18n="heroH1">I build backends that hold up under load.</h1>
+        <p class="lead reveal" data-i18n="heroLead">
+          12+ years shipping production PHP/Laravel systems — API design, databases,
+          performance, and the frontend when it's needed. Built for Malaysian and
+          remote international teams.
+        </p>
+
+        <div class="signal reveal" aria-hidden="true">
+          <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+            <polyline
+              class="signal-line"
+              points="0,30 220,30 260,30 285,12 310,48 335,22 360,38 385,30 620,30 650,30 675,16 700,44 725,30 980,30 1010,30 1035,20 1060,40 1085,30 1200,30"
+            />
+          </svg>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="stat-tick" data-i18n="statTick1">exp</span>
+            <span class="stat-num" data-count="12" data-suffix="+">0</span>
+            <span class="stat-cap" data-i18n="stat1">Years shipping production</span>
+          </div>
+          <div class="stat">
+            <span class="stat-tick" data-i18n="statTick2">latency</span>
+            <span class="stat-num" data-prefix="~" data-count="70" data-suffix="%">0</span>
+            <span class="stat-cap" data-i18n="stat2">Faster API responses</span>
+          </div>
+          <div class="stat">
+            <span class="stat-tick" data-i18n="statTick3">growth</span>
+            <span class="stat-num" data-prefix="~" data-count="35" data-suffix="%">0</span>
+            <span class="stat-cap" data-i18n="stat3">Paid membership growth</span>
+          </div>
+          <div class="stat">
+            <span class="stat-tick" data-i18n="statTick4">scale</span>
+            <span class="stat-num" data-count="500" data-suffix="k+">0</span>
+            <span class="stat-cap" data-i18n="stat4">Monthly clicks tracked</span>
+          </div>
+        </div>
+
+        <div class="actions reveal">
+          <a class="btn btn-primary" href={cv} download data-i18n="ctaCv">Download CV</a>
+          <a class="btn" href={`mailto:${email}`} data-i18n="ctaEmail">Email me</a>
+          <a class="btn btn-ghost" href={linkedin} target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href={github} target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </section>
+
+      <!-- SELECTED WORK -->
+      <section class="block wrap" id="work">
+        <div class="block-head">
+          <p class="eyebrow" data-i18n="workEyebrow">Selected work</p>
+          <h2 class="block-h2" data-i18n="workH2">Systems I owned end-to-end</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <header class="card-head">
+              <h3 class="card-name">Deemples</h3>
+              <span class="card-meta" data-i18n="p1Meta">Senior Full-Stack · 2024–Present</span>
+            </header>
+            <p class="card-lead" data-i18n="p1Lead">
+              Laravel APIs powering a live golf-booking platform connecting courses and
+              golfers across Asia.
+            </p>
+            <ul class="impact">
+              <li data-i18n="p1a">Built the membership & tee-time booking system end-to-end — paid memberships up ~35%.</li>
+              <li data-i18n="p1b">Cut API response times ~70% under load with endpoint refactoring and Redis caching.</li>
+              <li data-i18n="p1c">Documented 60+ endpoints, cutting integration time for mobile and web teams.</li>
+            </ul>
+            <div class="tags">
+              <span>Laravel</span><span>MySQL</span><span>Redis</span><span>Payments</span><span>REST</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <header class="card-head">
+              <h3 class="card-name">Indoleads</h3>
+              <span class="card-meta" data-i18n="p2Meta">Full-Stack · 2021–2024</span>
+            </header>
+            <p class="card-lead" data-i18n="p2Lead">
+              Affiliate marketing platform on a Laravel backend with an Angular dashboard
+              and high-volume tracking.
+            </p>
+            <ul class="impact">
+              <li data-i18n="p2a">Scaled tracking infrastructure to 500k+ monthly clicks across 20+ affiliate networks.</li>
+              <li data-i18n="p2b">Shipped 4 report types and dashboards, replacing manual reporting for advertisers and publishers.</li>
+              <li data-i18n="p2c">Set up the Docker-based dev environment for the engineering team.</li>
+            </ul>
+            <div class="tags">
+              <span>Laravel</span><span>Angular</span><span>MySQL</span><span>Docker</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <header class="card-head">
+              <h3 class="card-name">16Two</h3>
+              <span class="card-meta" data-i18n="p3Meta">Full-Stack · 2019–2021</span>
+            </header>
+            <p class="card-lead" data-i18n="p3Lead">
+              End-to-end web applications for agency clients — from requirements to
+              deployment, backend and frontend.
+            </p>
+            <ul class="impact">
+              <li data-i18n="p3a">Delivered full-stack apps for multiple clients incl. Fitworx and Ecobusinesspark.</li>
+              <li data-i18n="p3b">Owned the whole cycle: requirements, build, deploy.</li>
+            </ul>
+            <div class="tags">
+              <span>Laravel</span><span>Vue</span><span>JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="block wrap" id="skills">
+        <div class="block-head">
+          <p class="eyebrow" data-i18n="skillsEyebrow">Stack</p>
+          <h2 class="block-h2" data-i18n="skillsH2">What I work with</h2>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group reveal">
+            <p class="skill-label" data-i18n="skBackend">Backend</p>
+            <div class="tags">
+              <span>PHP</span><span>Laravel</span><span>Symfony</span><span>Node.js</span><span>REST APIs</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <p class="skill-label" data-i18n="skFrontend">Frontend</p>
+            <div class="tags">
+              <span>JavaScript</span><span>Vue / Nuxt</span><span>React</span><span>Angular</span><span>HTML / CSS</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <p class="skill-label" data-i18n="skData">Data & Infra</p>
+            <div class="tags">
+              <span>MySQL</span><span>PostgreSQL</span><span>Redis</span><span>Queues</span><span>Payments</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <p class="skill-label" data-i18n="skDevops">DevOps</p>
+            <div class="tags">
+              <span>Git</span><span>GitLab CI/CD</span><span>Docker</span><span>Linux</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <p class="skill-label" data-i18n="skAi">AI tooling</p>
+            <div class="tags">
+              <span>Copilot</span><span>Cursor</span><span>Claude Code</span><span>Prompt eng.</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <p class="skill-label" data-i18n="skPractices">Practices</p>
+            <div class="tags">
+              <span>SOLID</span><span>Design Patterns</span><span>Clean Architecture</span><span>TDD</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="block wrap" id="experience">
+        <div class="block-head">
+          <p class="eyebrow" data-i18n="expEyebrow">Track record</p>
+          <h2 class="block-h2" data-i18n="expH2">Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="tl-year">2024 —</span>
+            <div class="tl-body">
+              <span class="tl-role" data-i18n="e1r">Senior Full-Stack Developer</span>
+              <span class="tl-co">Deemples · Malaysia</span>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2021–24</span>
+            <div class="tl-body">
+              <span class="tl-role" data-i18n="e2r">Full-Stack Developer</span>
+              <span class="tl-co">Indoleads · Malaysia</span>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2019–21</span>
+            <div class="tl-body">
+              <span class="tl-role" data-i18n="e3r">Full-Stack Web Developer</span>
+              <span class="tl-co">16Two · Malaysia</span>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2017–18</span>
+            <div class="tl-body">
+              <span class="tl-role" data-i18n="e4r">Full-Stack Web Developer</span>
+              <span class="tl-co" data-i18n="e4c">Alpha-Apps · Remote</span>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2013–17</span>
+            <div class="tl-body">
+              <span class="tl-role" data-i18n="e5r">Web Developer</span>
+              <span class="tl-co" data-i18n="e5c">Spacetoon & freelance · Remote</span>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-year">2010–16</span>
+            <div class="tl-body">
+              <span class="tl-role" data-i18n="e6r">BSc, Computer Science & AI</span>
+              <span class="tl-co">Damascus University · Syria</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="block wrap contact" id="contact">
+        <p class="eyebrow" data-i18n="contactEyebrow">Open to work</p>
+        <h2 class="contact-h2" data-i18n="contactH2">
+          Looking for a senior backend or full-stack role. Remote-friendly.
+        </h2>
+        <div class="actions">
+          <a class="btn btn-primary" href={`mailto:${email}`}>{email}</a>
+          <a class="btn btn-ghost" href={linkedin} target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href={github} target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot wrap">
+      <span data-i18n="footLang">Arabic (native) · English (C1)</span>
+      <span class="foot-dim">© 2026 Abdulaziz Nour Eddin</span>
+    </footer>
+
+    <style is:global>
+      :root {
+        --ink: #0c1211;
+        --panel: #121b1a;
+        --panel-2: #16211f;
+        --line: #23302e;
+        --line-soft: #1a2523;
+        --text: #e7edeb;
+        --muted: #8fa09b;
+        --dim: #64756f;
+        --signal: #f2a93b;
+        --signal-soft: rgba(242, 169, 59, 0.14);
+        --font-display: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+        --font-body: "IBM Plex Sans", sans-serif;
+        --font-mono: "IBM Plex Mono", monospace;
+        --font-ar: "IBM Plex Sans Arabic", sans-serif;
+        --maxw: 1080px;
+      }
+      [data-theme="light"] {
+        --ink: #f3f5f4;
+        --panel: #ffffff;
+        --panel-2: #fbfbfa;
+        --line: #e0e5e3;
+        --line-soft: #ebefed;
+        --text: #14201e;
+        --muted: #556561;
+        --dim: #8b9995;
+        --signal: #b8720f;
+        --signal-soft: rgba(184, 114, 15, 0.1);
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--ink);
+        color: var(--text);
+        font-family: var(--font-body);
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        transition: background 0.35s ease, color 0.35s ease;
+        overflow-x: hidden;
+      }
+      [dir="rtl"] body,
+      [dir="rtl"] .hero-h1,
+      [dir="rtl"] .block-h2,
+      [dir="rtl"] .contact-h2,
+      [dir="rtl"] .brand-name { font-family: var(--font-ar); }
+
+      .wrap { max-width: var(--maxw); margin-inline: auto; padding-inline: 24px; }
+      a { color: inherit; text-decoration: none; }
+
+      /* faint texture so the dark base isn't flat */
+      .grain {
+        position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.5;
+        background:
+          radial-gradient(120% 80% at 100% 0%, var(--signal-soft), transparent 55%),
+          radial-gradient(90% 60% at 0% 10%, rgba(79, 209, 197, 0.05), transparent 50%);
+      }
+      main, .nav, .foot { position: relative; z-index: 1; }
+
+      /* NAV */
+      .nav {
+        position: sticky; top: 0; z-index: 20;
+        backdrop-filter: blur(10px);
+        background: color-mix(in srgb, var(--ink) 78%, transparent);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .nav-in { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+      .brand { display: inline-flex; align-items: center; gap: 12px; }
+      .brand-mark {
+        font-family: var(--font-mono); font-weight: 500; font-size: 13px;
+        letter-spacing: 0.06em; color: var(--signal);
+        border: 1px solid var(--line); border-radius: 7px;
+        width: 34px; height: 34px; display: grid; place-items: center;
+        background: var(--panel);
+      }
+      .brand-name { font-weight: 600; font-size: 15px; }
+      .nav-ctrl { display: flex; align-items: center; gap: 12px; }
+      .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+      .seg-btn {
+        font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.05em;
+        padding: 6px 12px; background: transparent; color: var(--muted);
+        border: 0; cursor: pointer; transition: color 0.2s, background 0.2s;
+      }
+      .seg-btn.is-on { background: var(--signal); color: #14100a; }
+      .icon-btn {
+        width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line);
+        background: var(--panel); cursor: pointer; display: grid; place-items: center;
+      }
+      .theme-dot {
+        width: 15px; height: 15px; border-radius: 50%;
+        background: var(--signal);
+        box-shadow: inset -4px -4px 0 0 var(--panel);
+      }
+      [data-theme="light"] .theme-dot { box-shadow: none; background: var(--signal); }
+
+      /* shared */
+      .eyebrow {
+        font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.18em;
+        text-transform: uppercase; color: var(--signal); margin: 0 0 14px;
+      }
+      [dir="rtl"] .eyebrow { letter-spacing: 0.02em; text-transform: none; font-family: var(--font-ar); font-weight: 600; }
+
+      /* HERO */
+      .hero { padding-top: clamp(48px, 9vw, 104px); padding-bottom: clamp(40px, 6vw, 72px); }
+      .hero-h1 {
+        font-family: var(--font-display); font-weight: 800;
+        font-size: clamp(2.4rem, 6.2vw, 4.4rem); line-height: 1.02;
+        letter-spacing: -0.02em; margin: 0 0 22px; max-width: 16ch;
+      }
+      .lead { font-size: clamp(1rem, 1.6vw, 1.18rem); color: var(--muted); max-width: 56ch; margin: 0; }
+
+      .signal { margin: 40px 0 8px; height: 56px; opacity: 0.9; }
+      .signal svg { width: 100%; height: 100%; display: block; }
+      .signal-line {
+        fill: none; stroke: var(--signal); stroke-width: 1.6;
+        stroke-linejoin: round; stroke-linecap: round;
+        stroke-dasharray: 2600; stroke-dashoffset: 2600;
+        animation: draw 2.2s cubic-bezier(0.6, 0, 0.2, 1) 0.3s forwards;
+      }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+
+      .stats {
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+        background: var(--line-soft); border: 1px solid var(--line);
+        border-radius: 12px; overflow: hidden; margin-top: 20px;
+      }
+      .stat { background: var(--panel); padding: 22px 20px; display: flex; flex-direction: column; gap: 8px; }
+      .stat-tick {
+        font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em;
+        text-transform: uppercase; color: var(--dim);
+      }
+      [dir="rtl"] .stat-tick { direction: ltr; text-align: start; }
+      .stat-num {
+        font-family: var(--font-display); font-weight: 700; font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+        line-height: 1; color: var(--text); font-variant-numeric: tabular-nums;
+      }
+      .stat-cap { font-size: 13px; color: var(--muted); line-height: 1.35; }
+
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+      .btn {
+        font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.02em;
+        padding: 11px 18px; border-radius: 9px; border: 1px solid var(--line);
+        background: var(--panel); color: var(--text); cursor: pointer;
+        transition: transform 0.15s ease, border-color 0.2s, background 0.2s, color 0.2s;
+      }
+      .btn:hover { transform: translateY(-2px); border-color: var(--signal); }
+      .btn-primary { background: var(--signal); color: #14100a; border-color: var(--signal); font-weight: 500; }
+      .btn-primary:hover { color: #14100a; filter: brightness(1.05); }
+      .btn-ghost { background: transparent; color: var(--muted); }
+
+      /* BLOCKS */
+      .block { padding-block: clamp(56px, 8vw, 92px); border-top: 1px solid var(--line-soft); }
+      .block-head { margin-bottom: 40px; }
+      .block-h2 {
+        font-family: var(--font-display); font-weight: 700;
+        font-size: clamp(1.7rem, 3.2vw, 2.3rem); letter-spacing: -0.015em; margin: 0;
+      }
+
+      /* CARDS */
+      .cards { display: grid; gap: 18px; }
+      .card {
+        border: 1px solid var(--line); border-radius: 14px; background: var(--panel);
+        padding: 28px; transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s;
+      }
+      .card:hover { border-color: color-mix(in srgb, var(--signal) 55%, var(--line)); transform: translateY(-3px); }
+      .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+      .card-name { font-family: var(--font-display); font-weight: 700; font-size: 1.4rem; margin: 0; letter-spacing: -0.01em; }
+      .card-meta { font-family: var(--font-mono); font-size: 12px; color: var(--dim); letter-spacing: 0.02em; }
+      [dir="rtl"] .card-meta { direction: ltr; }
+      .card-lead { color: var(--muted); margin: 0 0 18px; max-width: 60ch; }
+      .impact { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 10px; }
+      .impact li { position: relative; padding-inline-start: 22px; font-size: 14.5px; line-height: 1.5; }
+      .impact li::before {
+        content: ""; position: absolute; inset-inline-start: 2px; top: 9px;
+        width: 7px; height: 7px; background: var(--signal); border-radius: 2px; transform: rotate(45deg);
+      }
+      .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+      .tags span {
+        font-family: var(--font-mono); font-size: 11.5px; color: var(--muted);
+        border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; background: var(--panel-2);
+        letter-spacing: 0.01em;
+      }
+
+      /* SKILLS */
+      .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 32px; }
+      .skill-group { padding-top: 18px; border-top: 1px solid var(--line); }
+      .skill-label {
+        font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+        color: var(--text); margin: 0 0 14px;
+      }
+      [dir="rtl"] .skill-label { text-transform: none; letter-spacing: 0.01em; font-family: var(--font-ar); font-weight: 600; }
+
+      /* TIMELINE */
+      .timeline { list-style: none; margin: 0; padding: 0; }
+      .timeline li {
+        display: flex; gap: 24px; align-items: baseline;
+        padding: 18px 0; border-top: 1px solid var(--line-soft);
+      }
+      .timeline li:first-child { border-top: 0; }
+      .tl-year {
+        font-family: var(--font-mono); font-size: 13px; color: var(--signal);
+        flex: 0 0 84px; letter-spacing: 0.01em;
+      }
+      [dir="rtl"] .tl-year { direction: ltr; text-align: start; }
+      .tl-body { display: flex; flex-direction: column; gap: 2px; }
+      .tl-role { font-weight: 600; font-size: 15.5px; }
+      .tl-co { font-size: 13.5px; color: var(--muted); }
+
+      /* CONTACT */
+      .contact-h2 {
+        font-family: var(--font-display); font-weight: 700;
+        font-size: clamp(1.7rem, 3.4vw, 2.5rem); letter-spacing: -0.015em;
+        margin: 0 0 30px; max-width: 24ch;
+      }
+
+      /* FOOTER */
+      .foot {
+        display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+        padding-block: 34px; border-top: 1px solid var(--line-soft);
+        font-family: var(--font-mono); font-size: 12px; color: var(--dim); letter-spacing: 0.02em;
+      }
+      .foot-dim { color: var(--dim); }
+
+      /* reveal animation */
+      .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
+      .reveal.in { opacity: 1; transform: none; }
+
+      /* responsive */
+      @media (max-width: 860px) {
+        .skills { grid-template-columns: repeat(2, 1fr); }
+      }
+      @media (max-width: 620px) {
+        .stats { grid-template-columns: repeat(2, 1fr); }
+        .skills { grid-template-columns: 1fr; }
+        .brand-name { display: none; }
+        .timeline li { gap: 14px; }
+        .tl-year { flex-basis: 66px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .signal-line { animation: none; stroke-dashoffset: 0; }
+        html { scroll-behavior: auto; }
+      }
+    </style>
+
+    <script is:inline>
+      (function () {
+        const html = document.documentElement;
+
+        // ---------- i18n ----------
+        const S = {
+          brandName: { ar: "عبدالعزيز نور الدين" },
+          heroEyebrow: { ar: "مهندس Backend · Full-Stack أول" },
+          heroH1: { ar: "أبني أنظمة backend تصمد تحت الضغط." },
+          heroLead: {
+            ar: "أكثر من 12 سنة في بناء أنظمة PHP/Laravel إنتاجية — تصميم الـ APIs، قواعد البيانات، الأداء، والواجهة عند الحاجة. اشتغلت مع فرق محلية في ماليزيا وفرق دولية عن بُعد.",
+          },
+          statTick1: { ar: "خبرة" },
+          statTick2: { ar: "زمن الاستجابة" },
+          statTick3: { ar: "نمو" },
+          statTick4: { ar: "حجم" },
+          stat1: { ar: "سنة خبرة إنتاجية" },
+          stat2: { ar: "أسرع في استجابة الـ API" },
+          stat3: { ar: "نمو في الاشتراكات المدفوعة" },
+          stat4: { ar: "نقرة شهريًا متتبَّعة" },
+          ctaCv: { ar: "تحميل الـ CV" },
+          ctaEmail: { ar: "راسلني" },
+          workEyebrow: { ar: "مشاريع مختارة" },
+          workH2: { ar: "أنظمة ملكتها من البداية للنهاية" },
+          p1Meta: { ar: "Senior Full-Stack · 2024–الآن" },
+          p1Lead: { ar: "‏APIs بـ Laravel تشغّل منصّة حجز ملاعب غولف تربط الملاعب باللاعبين في آسيا." },
+          p1a: { ar: "بنيت نظام العضوية وحجز أوقات اللعب بالكامل — الاشتراكات المدفوعة ارتفعت ~35%." },
+          p1b: { ar: "خفّضت زمن استجابة الـ API بنسبة ~70% تحت الحِمل عبر إعادة هيكلة الـ endpoints و Redis caching." },
+          p1c: { ar: "وثّقت أكثر من 60 endpoint، فاختصر وقت التكامل لفرق الموبايل والويب." },
+          p2Meta: { ar: "Full-Stack · 2021–2024" },
+          p2Lead: { ar: "منصّة تسويق بالعمولة على backend بـ Laravel مع لوحة Angular وتتبّع عالي الحجم." },
+          p2a: { ar: "وسّعت بنية التتبّع لتتحمّل أكثر من 500k نقرة شهريًا عبر 20+ شبكة أفلييت." },
+          p2b: { ar: "أطلقت 4 أنواع تقارير ولوحات، حلّت محل التقارير اليدوية للمعلنين والناشرين." },
+          p2c: { ar: "جهّزت بيئة تطوير قائمة على Docker لفريق الهندسة." },
+          p3Meta: { ar: "Full-Stack · 2019–2021" },
+          p3Lead: { ar: "تطبيقات ويب متكاملة لعملاء وكالات — من المتطلبات حتى النشر، backend و frontend." },
+          p3a: { ar: "سلّمت تطبيقات full-stack لعدّة عملاء منهم Fitworx و Ecobusinesspark." },
+          p3b: { ar: "أدرت الدورة كاملة: المتطلبات، البناء، النشر." },
+          skillsEyebrow: { ar: "التقنيات" },
+          skillsH2: { ar: "أدواتي" },
+          skBackend: { ar: "الـ Backend" },
+          skFrontend: { ar: "الـ Frontend" },
+          skData: { ar: "البيانات والبنية" },
+          skDevops: { ar: "الـ DevOps" },
+          skAi: { ar: "أدوات الـ AI" },
+          skPractices: { ar: "الممارسات" },
+          expEyebrow: { ar: "السجلّ" },
+          expH2: { ar: "الخبرة" },
+          e1r: { ar: "مطوّر Full-Stack أول" },
+          e2r: { ar: "مطوّر Full-Stack" },
+          e3r: { ar: "مطوّر ويب Full-Stack" },
+          e4r: { ar: "مطوّر ويب Full-Stack" },
+          e4c: { ar: "Alpha-Apps · عن بُعد" },
+          e5r: { ar: "مطوّر ويب" },
+          e5c: { ar: "Spacetoon وأعمال حرّة · عن بُعد" },
+          e6r: { ar: "بكالوريوس علوم حاسوب وذكاء اصطناعي" },
+          contactEyebrow: { ar: "متاح للعمل" },
+          contactH2: { ar: "أبحث عن دور senior في الـ backend أو full-stack. مرحّب بالعمل عن بُعد." },
+          footLang: { ar: "العربية (لغة أم) · الإنجليزية (C1)" },
+        };
+        const EN = {};
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          EN[el.dataset.i18n] = el.textContent.trim();
+        });
+
+        function setLang(lang) {
+          const rtl = lang === "ar";
+          html.lang = lang;
+          html.dir = rtl ? "rtl" : "ltr";
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.dataset.i18n;
+            const val = lang === "ar" ? (S[key] && S[key].ar) : EN[key];
+            if (val != null) el.textContent = val;
+          });
+          document.querySelectorAll(".seg-btn").forEach((b) => {
+            const on = b.dataset.lang === lang;
+            b.classList.toggle("is-on", on);
+            b.setAttribute("aria-pressed", String(on));
+          });
+        }
+        document.querySelectorAll(".seg-btn").forEach((b) => {
+          b.addEventListener("click", () => setLang(b.dataset.lang));
+        });
+
+        // ---------- theme ----------
+        document.getElementById("theme-toggle").addEventListener("click", () => {
+          const next = html.dataset.theme === "dark" ? "light" : "dark";
+          html.dataset.theme = next;
+        });
+
+        // ---------- count-up ----------
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        function countUp(el) {
+          const target = +el.dataset.count;
+          const pre = el.dataset.prefix || "";
+          const suf = el.dataset.suffix || "";
+          if (reduce) { el.textContent = pre + target + suf; return; }
+          const dur = 1100, t0 = performance.now();
+          function tick(t) {
+            const p = Math.min((t - t0) / dur, 1);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = pre + Math.round(target * eased) + suf;
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        }
+
+        // ---------- reveal ----------
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+        window.addEventListener("load", () => {
+          document.querySelectorAll(".hero .reveal").forEach((el) => el.classList.add("in"));
+          setTimeout(() => document.querySelectorAll(".stat-num").forEach(countUp), 350);
+        });
+      })();
+    </script>
+  </body>
+</html>
